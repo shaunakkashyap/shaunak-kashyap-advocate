@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Kashyap Chambers monogram">
+  <rect x="2" y="2" width="60" height="60" fill="none" stroke="currentColor" stroke-width="1.2"/>
+  <line x1="2" y1="14" x2="62" y2="14" stroke="currentColor" stroke-width="0.6" opacity="0.5"/>
+  <line x1="2" y1="50" x2="62" y2="50" stroke="currentColor" stroke-width="0.6" opacity="0.5"/>
+  <!-- Stylised S+K ligature drawn as a single seal-like glyph -->
+  <g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="square" stroke-linejoin="miter">
+    <!-- S curve -->
+    <path d="M 28 22 C 28 19, 21 19, 21 23 C 21 27, 28 27, 28 31 C 28 35, 21 35, 21 32"/>
+    <!-- K -->
+    <line x1="35" y1="20" x2="35" y2="44"/>
+    <line x1="35" y1="32" x2="44" y2="22"/>
+    <line x1="35" y1="32" x2="44" y2="44"/>
+  </g>
+  <!-- gold dot -->
+  <circle cx="32" cy="56" r="1.4" fill="currentColor"/>
+</svg>
